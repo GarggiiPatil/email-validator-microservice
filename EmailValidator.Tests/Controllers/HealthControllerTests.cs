@@ -2,11 +2,11 @@ using Xunit;
 using Moq;
 using Microsoft.Extensions.Logging;
 using NATS.Client.Core;
-using {{NAMESPACE}}.controllers;
-using {{NAMESPACE}}.services;
-using {{NAMESPACE}}.services.http;
+using EmailValidator.controllers;
+using EmailValidator.services;
+using EmailValidator.services.http;
 
-namespace {{NAMESPACE}}.Tests.Controllers;
+namespace EmailValidator.Tests.Controllers;
 
 public class HealthControllerTests
 {
